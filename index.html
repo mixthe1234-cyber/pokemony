@@ -1,0 +1,134 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Start — GO HUB</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+<style>
+.rngbox,.flappybox{max-width:900px;margin:18px auto;padding:24px;border:1px solid #ffffff18;border-radius:24px;background:linear-gradient(145deg,#ffffff09,#ffffff03);box-shadow:0 25px 80px #0004}
+.rngroll{font-size:20px;padding:16px 28px;border:0;border-radius:16px;background:linear-gradient(135deg,#7180ff,#9b6cff);color:white;font-weight:1000;cursor:pointer;box-shadow:0 10px 35px #7180ff55}
+.rngroll:active{transform:scale(.97)}.rngresult{text-align:center;min-height:220px;display:grid;place-items:center}.rngpokemon{font-size:80px;filter:drop-shadow(0 15px 25px #0006);animation:pop .45s ease}.rngname{font-size:30px;font-weight:1000}.rngrare{font-size:17px;letter-spacing:2px}.rngstats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.rngstat{padding:12px;border:1px solid #fff2;border-radius:13px}.rngstat b{display:block;font-size:20px}.rng-history{display:grid;gap:7px;margin-top:18px}.rollitem{display:flex;justify-content:space-between;padding:11px 13px;border-radius:12px;background:#fff1}.rollitem .odds{opacity:.7}
+@keyframes pop{0%{transform:scale(.2) rotate(-10deg);opacity:0}70%{transform:scale(1.12)}100%{transform:scale(1);opacity:1}}
+.rarity-common{box-shadow:0 0 35px #ffffff18}.rarity-rare{box-shadow:0 0 55px #50a7ff55}.rarity-epic{box-shadow:0 0 65px #9c62ff77}.rarity-legendary{box-shadow:0 0 85px #ffb13b99}.rarity-mythic{box-shadow:0 0 110px #ff4ecb99}.rarity-secret{box-shadow:0 0 140px #62fff499}
+.diffbar{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.diff{padding:8px 12px;border-radius:99px;border:1px solid #fff2;color:#aeb6c8}.diff.active{background:#7180ff;color:#fff;border-color:#7180ff}
+#flappyCanvas{width:100%;border-radius:18px;display:block;background:linear-gradient(#65d5ff,#e8fbff 68%,#80bd55 68%)}.flappyhud{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:900;margin-bottom:10px}.flappybuttons{display:flex;gap:9px;justify-content:center;margin-top:12px}.flappybuttons button{padding:12px 20px;border:0;border-radius:13px;background:#7180ff;color:#fff;font-weight:900}
+@media(max-width:650px){.rngstats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head><body><div class="ambient a1"></div><div class="ambient a2"></div><header class="nav"><a class="logo" href="index.html"><b>⚡</b> GO<em>HUB</em></a><button id="mobile" class="mobile">☰</button><nav id="nav"><a href="index.html">Start</a><a href="pokedex.html">Pokédex</a><a href="raids.html">Raids</a><a href="pvp.html">PvP</a><a href="events.html">Eventy</a><a href="guides.html">Poradniki</a><a href="games.html">Gry</a><a href="tools.html">Centrum</a></nav><div class="actions"><button id="theme" class="btnsmall">☾</button></div></header><main><section class="page hero"><div class="hero-text"><span class="eyebrow">THE ULTIMATE FAN HUB</span><h1>Pokémon GO.<br><strong>Wszystko dla trenera.</strong></h1><p>Nowoczesny hub z Pokédexem, Raidami, PvP, eventami i poradnikami. Klikaj, odkrywaj i rozwijaj swój team.</p><div class="buttons"><a class="btn primary" href="pokedex.html">Otwórz Pokédex</a><a class="btn secondary" href="raids.html">Raid Center →</a></div></div><div class="hero-art"><div class="ring"></div><div class="ring ring2"></div><div class="ball"><i></i></div><span class="spark s1">⚡</span><span class="spark s2">🔥</span><span class="spark s3">💧</span></div></section><section class="page" style="padding-top:0"><div class="stats"><div><b>1025+</b><span>Pokémonów</span></div><div><b>18</b><span>Typów</span></div><div><b>3</b><span>Ligi PvP</span></div><div><b>∞</b><span>Możliwości</span></div></div></section><section class="page section"><div class="title"><div><span class="eyebrow">EXPLORE</span><h2>Wybierz swoją strefę</h2><p>Każda sekcja prowadzi na osobną stronę.</p></div></div><div class="cards"><a class="feature" href="pokedex.html"><div class="icon">📖</div><h3>Pokédex</h3><p class="muted">Wyszukiwanie, typy, grafiki i szczegóły.</p><span class="arrow">Otwórz →</span></a><a class="feature" href="raids.html"><div class="icon">⚔️</div><h3>Raid Center</h3><p class="muted">Legendary, Mega i Shadow — przygotuj team.</p><span class="arrow">Otwórz →</span></a><a class="feature" href="pvp.html"><div class="icon">🏆</div><h3>PvP Arena</h3><p class="muted">Great, Ultra i Master League.</p><span class="arrow">Otwórz →</span></a><a class="feature" href="events.html"><div class="icon">📅</div><h3>Eventy</h3><p class="muted">Kalendarz wydarzeń w efektownej formie.</p><span class="arrow">Otwórz →</span></a><a class="feature" href="guides.html"><div class="icon">🧠</div><h3>Poradniki</h3><p class="muted">Od początkującego do zaawansowanego.</p><span class="arrow">Otwórz →</span></a><a class="feature" href="pokedex.html"><div class="icon">✨</div><h3>Ulubione</h3><p class="muted">Gwiazdkuj Pokémony i wracaj do nich.</p><span class="arrow">Pokédex →</span></a></div></section><section class="page section"><div class="title"><div><span class="eyebrow">ARCADE</span><h2>Mini gry</h2><p>Odpocznij od łapania i pobij rekord.</p></div></div><div class="cards"><a class="feature" href="games.html"><div class="icon">⚡</div><h3>Pikachu Sky Dash</h3><p class="muted">Flappy-style mini game z lokalnym rekordem.</p><span class="arrow">Zagraj →</span></a><a class="feature" href="tools.html"><div class="icon">🎨</div><h3>Personalizacja</h3><p class="muted">Zmień tło i ustaw swój klimat GO HUB.</p><span class="arrow">Otwórz Centrum →</span></a><a class="feature" href="tools.html"><div class="icon">🎯</div><h3>Centrum trenera</h3><p class="muted">Cele, ulubione i szybkie narzędzia.</p><span class="arrow">Otwórz →</span></a></div></section>
+
+<section class="page section" id="rngZone">
+<div class="title"><div><span class="eyebrow">ULTRA RARE RNG</span><h2>🎲 Pokémon RNG — Roll for rarity</h2><p>Każdy roll losuje Pokémonа oraz jego rzadkość. Im mniejsza szansa, tym bardziej wyjątkowy drop.</p></div></div>
+<div class="rngbox" id="rngBox">
+<div class="rngresult" id="rngResult"><div><div class="rngpokemon">🎲</div><div class="rngname">READY TO ROLL</div><p class="muted">Spróbuj szczęścia.</p></div></div>
+<div style="text-align:center"><button class="rngroll" id="rollBtn">🎲 ROLL</button><p id="rollCount" class="muted">Rolls: 0</p></div>
+<div class="rngstats"><div class="rngstat"><span>Najrzadszy</span><b id="bestRarity">—</b></div><div class="rngstat"><span>Najlepsza szansa</span><b id="bestOdds">—</b></div><div class="rngstat"><span>Legendary+</span><b id="legendCount">0</b></div><div class="rngstat"><span>Mythic+</span><b id="mythicCount">0</b></div></div>
+<div class="rng-history" id="rngHistory"></div>
+</div>
+<div class="tip"><b>🎯 Przykład:</b> Pokémon może wypaść jako <b>1/10</b>, <b>1/100</b>, <b>1/1 000</b>, <b>1/10 000</b>, <b>1/100 000</b> albo jeszcze rzadziej. System używa losowania probabilistycznego — nie gwarantuje konkretnego dropu.</div>
+</section>
+
+<section class="page section" id="flappyZone">
+<div class="title"><div><span class="eyebrow">PIKACHU ARCADE</span><h2>⚡ Flappy Pikachu</h2><p>Start łatwo. Im dalej lecisz, tym trudniej. Wynik jest liczony cały czas.</p></div></div>
+<div class="flappybox">
+<div class="diffbar"><span class="diff active" id="dEasy">EASY</span><span class="diff" id="dMed">MEDIUM</span><span class="diff" id="dHard">HARD</span><span class="diff" id="dInsane">INSANE</span></div>
+<div class="flappyhud"><span id="fScore">SCORE: 0</span><span id="fBest">BEST: 0</span><span id="fLevel">LEVEL: EASY</span></div>
+<canvas id="flappyCanvas" width="900" height="480"></canvas>
+<div class="flappybuttons"><button id="fJump">⚡ SKOK</button><button id="fRestart">↻ RESTART</button></div>
+<p id="fStatus" class="muted" style="text-align:center">Dotknij ekranu albo naciśnij SPACJĘ, aby wystartować.</p>
+</div>
+</section>
+<section class="page section" id="mega">
+<div class="title"><div><span class="eyebrow">MEGA CENTER</span><h2>Cały GO HUB w jednym miejscu</h2><p>Nie potrzebujesz żadnych dodatkowych plików ani podstron.</p></div></div>
+<div id="megaMenu"><button class="active" data-panel="about">📚 Wiedza</button><button data-panel="game">🎮 Gra</button><button data-panel="bg">🎨 Tła</button><button data-panel="tools">🧠 Narzędzia</button></div>
+<div id="about" class="megaPanel active"><article class="article"><h2>📚 Wielki poradnik trenera</h2><div class="infoGrid">
+<div class="infoCard"><h3>🚀 Start</h3><p>Łap Pokémony, kręć PokéStopy, wykonuj zadania i oszczędzaj Stardust na wartościowe Pokémony.</p></div>
+<div class="infoCard"><h3>🎯 Łapanie</h3><p>Ćwicz Curveball i Excellent Throws. Odpowiednie Berries i Poké Balle pomagają przy trudnych Pokémonach.</p></div>
+<div class="infoCard"><h3>💎 Zasoby</h3><p>Candy służy do ewolucji i wzmacniania, a Stardust jest jednym z najważniejszych zasobów.</p></div>
+<div class="infoCard"><h3>⚔️ Raidy</h3><p>Sprawdź typ bossa, jego słabości, kontry oraz potrzebną liczbę trenerów.</p></div>
+<div class="infoCard"><h3>🏆 PvP</h3><p>Liczą się limity CP, ruchy, energia, tarcze, zmiany i synergia drużyny.</p></div>
+<div class="infoCard"><h3>📅 Eventy</h3><p>Przed eventem sprawdź bonusy, storage, Item Bag i zaplanuj bezpieczną trasę.</p></div>
+</div><div class="tip"><b>💡 Najważniejsza zasada:</b> nie ulepszaj wszystkiego na ślepo. Najpierw określ zastosowanie Pokémona.</div>
+<h2>⚔️ Jak budować team do Raidów?</h2><div class="steps"><div class="step"><b>1</b><div><strong>Typ bossa</strong><br><span>Ustal skuteczne typy ataków.</span></div></div><div class="step"><b>2</b><div><strong>Kontry</strong><br><span>Wybierz Pokémony z dobrym typem i ruchami.</span></div></div><div class="step"><b>3</b><div><strong>Zasoby</strong><br><span>Przygotuj Revives, Potions i odpowiednią liczbę trenerów.</span></div></div></div>
+<h2>🏆 Podstawy PvP</h2><ul><li>Nie spalaj tarcz bez powodu.</li><li>Ucz się kosztów energii ruchów.</li><li>Obserwuj zmiany przeciwnika.</li><li>Buduj drużynę z dobrym pokryciem słabości.</li></ul></article></div>
+<div id="game" class="megaPanel"><div class="gamebox"><h2 style="text-align:center">⚡ Pikachu Sky Dash</h2><p class="muted" style="text-align:center">Dotknij ekranu, przycisku albo naciśnij SPACJĘ.</p><canvas id="oneGame" width="760" height="430"></canvas><div class="gameBtns"><button id="oneJump">⚡ SKOK</button><button id="oneRestart">↻ RESTART</button></div><p id="oneScore" class="muted" style="text-align:center">Wynik: 0 • Rekord: 0</p></div></div>
+<div id="bg" class="megaPanel"><article class="article"><h2>🎨 Zmień tło całej strony</h2><p>Wybierz klimat. Ustawienie zapisuje się na urządzeniu.</p><div class="bgGrid"><button data-bg="default" style="background:#060810">NIGHT</button><button data-bg="ocean" style="background:#041018">OCEAN</button><button data-bg="sunset" style="background:#18090d">SUNSET</button><button data-bg="forest" style="background:#06130c">FOREST</button><button data-bg="pika" style="background:#161006">PIKACHU</button></div></article></div>
+<div id="tools" class="megaPanel"><article class="article"><h2>🧠 Centrum trenera</h2><div class="infoGrid"><div class="infoCard"><h3>🎲 Losowy Pokémon</h3><p>Wylosuj numer z Pokédexu.</p><button class="btnsmall" id="randomOne">Losuj</button><p id="randomResult" class="arrow"></p></div><div class="infoCard"><h3>⭐ Ulubione</h3><p>Gwiazdkuj Pokémony w Pokédexie. Lista zapisuje się lokalnie.</p></div><div class="infoCard"><h3>📊 Cele</h3><p>Pokédex 62% • Raidy 44% • PvP 30% • Arcade 75%</p></div></div></article></div>
+</section></main><footer><a class="logo" href="index.html"><b>⚡</b> GO<em>HUB</em></a><p>Fanowski projekt • nie jest powiązany z Niantic ani The Pokémon Company.</p><small>© 2026 GO HUB</small></footer><div id="toast"></div><script src="app.js"></script>
+<script>
+(function(){
+const buttons=document.querySelectorAll("#megaMenu button"), panels=document.querySelectorAll(".megaPanel");
+buttons.forEach(b=>b.onclick=()=>{buttons.forEach(x=>x.classList.remove("active"));panels.forEach(x=>x.classList.remove("active"));b.classList.add("active");document.getElementById(b.dataset.panel).classList.add("active")});
+function bg(v){document.body.classList.remove("theme-ocean","theme-sunset","theme-forest","theme-pika");if(v!="default")document.body.classList.add("theme-"+v);localStorage.setItem("gohub-bg",v)}
+document.querySelectorAll("[data-bg]").forEach(b=>b.onclick=()=>bg(b.dataset.bg));const saved=localStorage.getItem("gohub-bg");if(saved)bg(saved);
+document.getElementById("randomOne")?.addEventListener("click",()=>document.getElementById("randomResult").textContent="Pokémon #"+(Math.floor(Math.random()*1025)+1));
+const c=document.getElementById("oneGame");if(c){const x=c.getContext("2d"),j=document.getElementById("oneJump"),r=document.getElementById("oneRestart"),sc=document.getElementById("oneScore");let best=+localStorage.getItem("gohub-best")||0,score=0,y=210,v=0,ps=[],f=0,alive=true;function reset(){score=0;y=210;v=0;ps=[];f=0;alive=true}function flap(){if(!alive)reset();v=-7.2}function add(){ps.push({x:c.width,top:45+Math.random()*175,gap:145,passed:false})}function loop(){f++;if(alive){v+=.38;y+=v;if(f%105==0)add();for(const p of ps){p.x-=3.2;if(!p.passed&&p.x+52<75){p.passed=true;score++;if(score>best){best=score;localStorage.setItem("gohub-best",best)}}if(75<p.x+52&&107>p.x&&(y<p.top||y+30>p.top+p.gap))alive=false}if(y<0||y+30>c.height-35)alive=false}x.clearRect(0,0,c.width,c.height);x.fillStyle="#70c94d";x.fillRect(0,c.height-35,c.width,35);x.fillStyle="#42a94b";ps.forEach(p=>{x.fillRect(p.x,0,52,p.top);x.fillRect(p.x,p.top+p.gap,52,c.height-p.top-p.gap-35)});x.font="40px sans-serif";x.fillText("⚡",72,y+12);x.font="900 22px Inter";x.fillStyle="#182033";x.fillText("SCORE "+score,15,30);x.fillText("BEST "+best,15,58);if(!alive){x.font="900 30px Inter";x.fillText("GAME OVER",c.width/2-100,c.height/2)}sc.textContent="Wynik: "+score+" • Rekord: "+best;requestAnimationFrame(loop)}j.onclick=flap;r.onclick=reset;c.onclick=flap;document.addEventListener("keydown",e=>{if(e.code==="Space")flap()});reset();loop()}
+})();
+</script>
+<script>
+(function(){
+/* ================= RNG POKEMON ================= */
+const names=["Pikachu","Eevee","Charizard","Mewtwo","Gengar","Lucario","Garchomp","Greninja","Rayquaza","Giratina","Darkrai","Mew","Celebi","Lugia","Ho-Oh","Arceus","Zacian","Zamazenta","Kyogre","Groudon","Reshiram","Zekrom","Necrozma","Miraidon","Koraidon"];
+const icons=["⚡","🦊","🔥","🧬","👻","🥊","🐉","💧","🐲","🌑","🌑","✨","🌿","🪽","🔥","👑","⚔️","🛡️","🌊","🌋","🐉","⚡","🌌","⚡","🐲"];
+const rarities=[
+ {name:"COMMON",odds:2,cls:"common",min:0},
+ {name:"UNCOMMON",odds:10,cls:"rare",min:0},
+ {name:"RARE",odds:100,cls:"rare",min:0},
+ {name:"EPIC",odds:1000,cls:"epic",min:0},
+ {name:"LEGENDARY",odds:10000,cls:"legendary",min:0},
+ {name:"MYTHIC",odds:100000,cls:"mythic",min:0},
+ {name:"ULTRA SECRET",odds:1000000,cls:"secret",min:0}
+];
+let rolls=+localStorage.getItem("gohub-rolls")||0, best=+localStorage.getItem("gohub-best-rarity")||0, leg=+localStorage.getItem("gohub-legend")||0, myth=+localStorage.getItem("gohub-myth")||0;
+const rollBtn=document.getElementById("rollBtn");
+function rollRarity(){
+ let r=Math.random();
+ let chosen=rarities[0];
+ /* Weighted roll: the rarest tiers require increasingly tiny probabilities. */
+ for(let i=rarities.length-1;i>=1;i--) if(r < 1/rarities[i].odds){chosen=rarities[i];break}
+ return chosen;
+}
+function doRoll(){
+ if(!rollBtn)return;
+ rollBtn.disabled=true;rollBtn.textContent="🎲 ROLLING...";
+ const result=document.getElementById("rngResult");
+ result.innerHTML='<div><div class="rngpokemon">✨</div><div class="rngname">ROLLING...</div><p class="muted">Szczęście jest losowe...</p></div>';
+ setTimeout(()=>{
+  const rare=rollRarity(), idx=Math.floor(Math.random()*names.length), name=names[idx], icon=icons[idx];
+  rolls++; if(rare.odds>best)best=rare.odds;if(rare.odds>=10000)leg++;if(rare.odds>=100000)myth++;
+  localStorage.setItem("gohub-rolls",rolls);localStorage.setItem("gohub-best-rarity",best);localStorage.setItem("gohub-legend",leg);localStorage.setItem("gohub-myth",myth);
+  const box=document.getElementById("rngBox");box.className="rngbox rarity-"+rare.cls;
+  result.innerHTML='<div><div class="rngpokemon">'+icon+'</div><div class="rngname">'+name+'</div><div class="rngrare">'+rare.name+' • 1/'+rare.odds.toLocaleString("en-US")+'</div><p class="muted">'+(rare.odds>=1000000?"🌟 IMPOSSIBLE-LIKE DROP!":rare.odds>=100000?"💎 ABSURDLY RARE!":rare.odds>=10000?"🔥 LEGENDARY HIT!":rare.odds>=1000?"✨ EPIC DROP!":"Nice roll!")+'</p></div>';
+  document.getElementById("rollCount").textContent="Rolls: "+rolls;
+  document.getElementById("bestRarity").textContent=best?("1/"+best.toLocaleString("en-US")):"—";
+  document.getElementById("bestOdds").textContent=best?("1/"+best.toLocaleString("en-US")):"—";
+  document.getElementById("legendCount").textContent=leg;document.getElementById("mythicCount").textContent=myth;
+  const item=document.createElement("div");item.className="rollitem";item.innerHTML="<span>"+icon+" "+name+" <b>"+rare.name+"</b></span><span class=\"odds\">1/"+rare.odds.toLocaleString("en-US")+"</span>";document.getElementById("rngHistory").prepend(item);
+  while(document.getElementById("rngHistory").children.length>8)document.getElementById("rngHistory").lastChild.remove();
+  rollBtn.disabled=false;rollBtn.textContent="🎲 ROLL";
+ },650);
+}
+rollBtn?.addEventListener("click",doRoll);
+
+/* ================= FLAPPY ================= */
+const c=document.getElementById("flappyCanvas");
+if(c){
+ const ctx=c.getContext("2d"),jump=document.getElementById("fJump"),restart=document.getElementById("fRestart");
+ let score=0,bestScore=+localStorage.getItem("gohub-flappy-best")||0,y=220,vy=0,pipes=[],frame=0,alive=true,started=false,diff="EASY";
+ const modes={EASY:{gap:185,speed:2.8,gravity:.34,interval:120},MEDIUM:{gap:155,speed:3.5,gravity:.38,interval:108},HARD:{gap:130,speed:4.3,gravity:.42,interval:94},INSANE:{gap:108,speed:5.2,gravity:.47,interval:82}};
+ function current(){let m=modes[diff];let stage=score>=40?"INSANE":score>=25?"HARD":score>=10?"MEDIUM":"EASY"; if(diff==="EASY")stage=score>=40?"INSANE":score>=25?"HARD":score>=10?"MEDIUM":"EASY";return modes[stage]?{...modes[stage],stage}: {...modes[diff],stage:diff}}
+ function setLevel(stage){document.querySelectorAll(".diff").forEach(e=>e.classList.remove("active"));document.getElementById(stage==="EASY"?"dEasy":stage==="MEDIUM"?"dMed":stage==="HARD"?"dHard":"dInsane").classList.add("active");document.getElementById("fLevel").textContent="LEVEL: "+stage}
+ function reset(){score=0;y=220;vy=0;pipes=[];frame=0;alive=true;started=false;setLevel("EASY");document.getElementById("fStatus").textContent="Dotknij lub naciśnij SPACJĘ, aby wystartować."}
+ function flap(){if(!alive)reset();started=true;alive=true;vy=-7.4;document.getElementById("fStatus").textContent="Leć! Poziom rośnie wraz z wynikiem."}
+ function addPipe(){let m=current(),top=35+Math.random()*(c.height-35-m.gap-100);pipes.push({x:c.width,top,gap:m.gap,passed:false})}
+ function draw(){
+  const m=current();ctx.clearRect(0,0,c.width,c.height);
+  const g=ctx.createLinearGradient(0,0,0,c.height);g.addColorStop(0,"#6bd7ff");g.addColorStop(.67,"#e9fbff");g.addColorStop(.671,"#8dc65c");g.addColorStop(1,"#62aa43");ctx.fillStyle=g;ctx.fillRect(0,0,c.width,c.height);
+  ctx.fillStyle="#48a94c";pipes.forEach(p=>{ctx.fillRect(p.x,0,58,p.top);ctx.fillRect(p.x,p.top+p.gap,58,c.height-p.top-p.gap-32)});
+  ctx.font="42px sans-serif";ctx.fillText("⚡",72,y+14);
+  ctx.font="900 23px Inter";ctx.fillStyle="#172033";ctx.fillText("SCORE: "+score,18,31);ctx.fillText("BEST: "+bestScore,18,61);ctx.fillText("LEVEL: "+m.stage,18,91);
+  if(!started){ctx.font="900 30px Inter";ctx.fillText("READY?",c.width/2-55,c.height/2)}
+  if(!alive){ctx.font="900 32px Inter";ctx.fillText("GAME OVER",c.width/2-100,c.height/2);ctx.font="16px Inter";ctx.fillText("SKOK = restart + lot",c.width/2-80,c.height/2+30)}
+ }
+ function loop(){
+  frame++;let m=current();if(started&&alive){vy+=m.gravity;y+=vy;if(frame%m.interval===0)addPipe();pipes.forEach(p=>{p.x-=m.speed;if(!p.passed&&p.x+58<75){p.passed=true;score++;if(score>bestScore){bestScore=score;localStorage.setItem("gohub-flappy-best",bestScore)}}if(75<p.x+58&&107>p.x&&(y<p.top||y+31>p.top+p.gap))alive=false});pipes=pipes.filter(p=>p.x>-70);if(y<0||y+31>c.height-32)alive=false;setLevel(m.stage)}
+  draw();document.getElementById("fScore").textContent="SCORE: "+score;document.getElementById("fBest").textContent="BEST: "+bestScore;requestAnimationFrame(loop)
+ }
+ jump.onclick=flap;restart.onclick=reset;c.onclick=flap;document.addEventListener("keydown",e=>{if(e.code==="Space"||e.code==="ArrowUp")flap()});reset();loop();
+}
+})();
+</script></body></html>
